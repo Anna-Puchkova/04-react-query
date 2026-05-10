@@ -66,7 +66,9 @@ export default function App() {
           pageCount={safeTotalPages}
           pageRangeDisplayed={5}
           marginPagesDisplayed={1}
-          onPageChange={({ selected }) => setPage(selected + 1)}
+          onPageChange={(event: { selected: number }) =>
+            setPage(event.selected + 1)
+          }
           forcePage={Math.max(page - 1, 0)}
           containerClassName={css.pagination}
           activeClassName={css.active}
