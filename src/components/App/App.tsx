@@ -7,8 +7,8 @@ import Loader from "../Loader/Loader";
 import ErrorMessage from "../ErrorMessage/ErrorMessage";
 import ReactPaginate from "react-paginate";
 
-import type { Movie } from "../types/movie";
-import { fetchMovies } from "../services/movieService";
+import type { Movie } from "../../types/movie";
+import { fetchMovies } from "../../services/movieService";
 
 import css from "./App.module.css";
 
